@@ -1,0 +1,1 @@
+![alt](https://media.discordapp.net/attachments/1524920093916790896/1539317452398395423/Screenshot_2026-08-18_at_12.56.48_PM.png?ex=6a85e097&is=6a848f17&hm=b8f05a1468488b29c1809d6f9e34d6bda090a9c824d018dd165798e8ea6e884b&=&format=webp&quality=lossless)
